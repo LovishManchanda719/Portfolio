@@ -4,7 +4,7 @@ import shivBandImg from './assets/shiv-band-banner.png';
 
 export const PERSONAL_INFO = {
   name: "Lovish Manchanda",
-  title: "Full Stack Developer & CS Student",
+  title: "Software Developer & CS Student",
   email: "lovishmanchanda480@gmail.com",
   phone: "(+91) 8750703059",
   location: "New Delhi, India",
@@ -18,8 +18,8 @@ export const EDUCATION: Education[] = [
   {
     institution: "Delhi Technological University (DTU)",
     degree: "Bachelor of Technology in Computer Science and Engineering",
-    duration: "2023 – 2027 (Expected)",
-    grade: "CGPA: 8.49",
+    duration: "Expected May 2027",
+    grade: "CGPA: 8.51",
     location: "Delhi, India"
   },
   {
@@ -33,7 +33,7 @@ export const EDUCATION: Education[] = [
     institution: "Sneh International School",
     degree: "Class X - CBSE Board",
     duration: "2019 – 2021",
-    grade: "Percentage: 94.8%",
+    grade: "Percentage: 95%",
     location: "Preet Vihar, Delhi"
   }
 ];
@@ -45,9 +45,9 @@ export const EXPERIENCE: Experience[] = [
     location: "Bangalore, India",
     duration: "May 2026 – July 2026",
     points: [
-      "Engineered an automation pipeline using Playwright and PyWinAuto to extract data from Vena, validate Excel reports, and upload them to Axiom.",
-      "Reduced report processing time from 90+ minutes to under 20 minutes, achieving a 78% efficiency gain.",
-      "Implemented parallel processing for multiple reports, increasing workflow throughput by over 4.5× and eliminating manual effort."
+      "Built a Python automation pipeline using Playwright and PyWinAuto for Vena-to-Axiom data processing.",
+      "Automated Excel validation and migration, reducing processing time from 90+ minutes to under 20 minutes.",
+      "Enabled parallel report processing, increasing workflow throughput by 4.5× and eliminating manual effort."
     ]
   },
   {
@@ -56,9 +56,9 @@ export const EXPERIENCE: Experience[] = [
     location: "Noida, Delhi",
     duration: "Jan 2026 – April 2026",
     points: [
-      "Developed a React + Python car infotainment system, implementing media, navigation, and system control modules.",
+      "Developed a React + Python car infotainment system with media, navigation, and system control modules.",
       "Deployed on Raspberry Pi and migrated to Toradex boards, improving stability and performance by 35%.",
-      "Optimized API-hardware integration, reducing system response time by 40%."
+      "Optimized API-hardware integration, reducing overall system response time by 40%."
     ]
   },
   {
@@ -67,7 +67,7 @@ export const EXPERIENCE: Experience[] = [
     location: "NSP, Delhi",
     duration: "July 2025 – Aug 2025",
     points: [
-      "Built responsive UIs using Next.js and Tailwind CSS, improving page speed by 50%.",
+      "Built responsive interfaces using Next.js and Tailwind CSS, improving page speed by 50%.",
       "Integrated REST APIs with MongoDB, reducing data latency by 40%.",
       "Refactored codebase and improved dev handover docs, cutting onboarding time by 30%."
     ]
@@ -79,19 +79,19 @@ export const PROJECTS: Project[] = [
     title: "TripNest",
     image: tripNestImg,
     description: [
-      "MERN Stack Hotel Booking Platform built scalable hotel booking app; handled 100+ test bookings.",
-      "Implemented auth and dashboard; reduced navigation time by 60%."
+      "Engineered a scalable hotel booking app that handled 100+ test bookings.",
+      "Implemented authentication and a dashboard, reducing navigation time by 60%."
     ],
     techStack: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS", "Render"],
     date: "July 2025 – Aug 2025",
-    liveLink: "https://wanderlust-hd9q.onrender.com/",
+    liveLink: "https://trip-nest-snowy.vercel.app/",
     repoLink: "https://github.com/LovishManchanda719/Wanderlust"
   },
   {
     title: "Shiv Band",
     image: shivBandImg,
     description: [
-      "Event Booking Web App developed event-booking platform; boosted client visibility by 80%.",
+      "Developed an event-booking platform that boosted client visibility by 80%.",
       "Optimized images and routing, cutting mobile load time by 50%."
     ],
     techStack: ["Next.js", "Tailwind CSS", "Vercel"],
@@ -104,11 +104,11 @@ export const PROJECTS: Project[] = [
 export const SKILLS: SkillCategory[] = [
   {
     category: "Languages",
-    items: ["C++", "C", "Python", "JavaScript", "TypeScript"]
+    items: ["C++", "C", "Python", "JavaScript"]
   },
   {
     category: "Web Technologies",
-    items: ["React.js", "Next.js", "Node.js", "Express.js", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "REST API"]
+    items: ["React.js", "Next.js", "Node.js", "Express.js", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "REST APIs"]
   },
   {
     category: "Databases & Tools",
@@ -116,15 +116,15 @@ export const SKILLS: SkillCategory[] = [
   },
   {
     category: "CS Fundamentals",
-    items: ["Data Structures & Algorithms", "OOP", "Operating Systems", "DBMS", "Computer Networks", "SQL"]
+    items: ["Data Structures & Algorithms", "OOP", "Operating Systems", "DBMS", "Computer Networks", "SQL", "Data Processing", "API Integration", "Automation"]
   }
 ];
 
 export const ACHIEVEMENTS: Achievement[] = [
   {
-    title: "LeetCode Knight",
+    title: "400+ problems solved",
     platform: "LeetCode",
-    description: "Solved 327+ problems focusing on arrays, strings, recursion, and DP. Peak Rating: 1520.",
+    description: "Solved 400+ problems across arrays, strings, recursion, and dynamic programming.",
     link: "https://leetcode.com/u/Lovish480/"
   },
   {
