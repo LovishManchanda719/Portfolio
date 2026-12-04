@@ -1,6 +1,9 @@
 import { Project, Experience, Education, Achievement, SkillCategory, Extracurricular } from './types';
 import tripNestImg from './assets/tripnest-banner.png';
 import shivBandImg from './assets/shiv-band-banner.png';
+import wellsFargoLogo from './assets/wells-fargo-logo.png';
+import zapticsLogo from './assets/zaptics-logo.png';
+import krayonsLogo from './assets/krayons-logo.png';
 
 export const PERSONAL_INFO = {
   name: "Lovish Manchanda",
@@ -42,6 +45,7 @@ export const EXPERIENCE: Experience[] = [
   {
     role: "Technology Program Intern",
     company: "Wells Fargo",
+    logo: { src: wellsFargoLogo },
     location: "Bangalore, India",
     duration: "May 2026 – July 2026",
     points: [
@@ -53,6 +57,7 @@ export const EXPERIENCE: Experience[] = [
   {
     role: "Software Developer Intern",
     company: "Zaptics",
+    logo: { src: zapticsLogo, variant: 'symbol' },
     location: "Noida, Delhi",
     duration: "Jan 2026 – April 2026",
     points: [
@@ -64,6 +69,7 @@ export const EXPERIENCE: Experience[] = [
   {
     role: "Full Stack Developer Intern",
     company: "Krayons",
+    logo: { src: krayonsLogo, variant: 'padded' },
     location: "NSP, Delhi",
     duration: "July 2025 – Aug 2025",
     points: [

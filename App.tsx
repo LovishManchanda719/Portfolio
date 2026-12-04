@@ -1,6 +1,9 @@
 import React from 'react';
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail } from 'lucide-react';
-import { ACHIEVEMENTS, EDUCATION, EXPERIENCE, EXTRACURRICULAR, PERSONAL_INFO, PROJECTS, SKILLS } from './constants';
+import { FaLinkedin } from 'react-icons/fa';
+import { SiCodeforces, SiGithub } from 'react-icons/si';
+import { AboutDetails } from './components/AboutDetails';
+import { EXPERIENCE, PERSONAL_INFO, PROJECTS } from './constants';
 import './index.css';
 
 const App: React.FC = () => (
@@ -78,10 +81,21 @@ const App: React.FC = () => (
             {EXPERIENCE.map((job) => (
               <article className="experience-row" key={job.company}>
                 <div className="experience-date">{job.duration}</div>
-                <div className="experience-main"><h3>{job.role}</h3><p className="company-line">{job.company}<span>{job.location}</span></p>
+                <div className="experience-main">
+                  <div className="experience-role">
+                    {job.logo && (
+                      <div className="experience-logo" data-variant={job.logo.variant}>
+                        <div className="experience-logo-mark"><img src={job.logo.src} alt="" /></div>
+                      </div>
+                    )}
+                    <div>
+                      <h3>{job.role}</h3>
+                      <p className="company-line">{job.company}{job.location && <span>{job.location}</span>}</p>
+                    </div>
+                  </div>
                   <ul>{job.points.map((point) => <li key={point}>{point}</li>)}</ul>
                 </div>
-                <ArrowUpRight className="experience-arrow" size={19} aria-hidden="true" />
+                <ArrowUpRight className="experience-arrow" size={18} aria-hidden="true" />
               </article>
             ))}
           </div>
@@ -90,18 +104,20 @@ const App: React.FC = () => (
 
       <section className="about-section section-wrap" id="about">
         <div className="about-intro"><p className="section-kicker">A little more</p><h2>Curious by nature.<br /><em>Practical by design.</em></h2><p>I’m studying Computer Science at DTU and building a foundation across software engineering, data, and systems. Outside internships and projects, I contribute to student tech communities and keep learning through problem solving.</p></div>
-        <div className="about-details">
-          <div className="detail-block"><h3>Education</h3>{EDUCATION.slice(0, 2).map((edu) => <div className="education-entry" key={edu.degree}><strong>{edu.institution}</strong><span>{edu.degree}</span><small>{edu.duration} <b>{edu.grade}</b></small></div>)}</div>
-          <div className="detail-block"><h3>Tools I use</h3>{SKILLS.map((group) => <div className="skill-group" key={group.category}><span>{group.category}</span><p>{group.items.join(' · ')}</p></div>)}</div>
-          <div className="detail-block"><h3>Beyond the code</h3><div className="activity-list">{EXTRACURRICULAR.map((activity) => <p key={activity.organization}><strong>{activity.role}</strong><span>{activity.organization}</span></p>)}</div></div>
-          <div className="detail-block coding-block"><h3>Problem solving</h3>{ACHIEVEMENTS.map((achievement) => <a className="coding-link" href={achievement.link} key={achievement.platform} target="_blank" rel="noreferrer"><span><strong>{achievement.platform}</strong><small>{achievement.description}</small></span><ArrowUpRight size={16} /></a>)}</div>
-        </div>
+        <AboutDetails />
       </section>
     </main>
 
     <footer className="site-footer section-wrap">
       <div><p className="section-kicker">Have something in mind?</p><h2>Let’s make it work.</h2></div>
-      <div className="footer-right"><a className="footer-email" href={`mailto:${PERSONAL_INFO.email}`}><Mail size={17} /> {PERSONAL_INFO.email} <ArrowUpRight size={16} /></a><div className="footer-social"><a href={PERSONAL_INFO.github} target="_blank" rel="noreferrer">GitHub</a><a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer">LinkedIn</a><a href={PERSONAL_INFO.codeforces} target="_blank" rel="noreferrer">Codeforces</a></div></div>
+      <div className="footer-right">
+        <a className="footer-email" href={`mailto:${PERSONAL_INFO.email}`}><Mail size={17} /> {PERSONAL_INFO.email} <ArrowUpRight size={16} /></a>
+        <div className="footer-social">
+          <a href={PERSONAL_INFO.github} target="_blank" rel="noreferrer"><SiGithub aria-hidden="true" /> GitHub</a>
+          <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer"><FaLinkedin aria-hidden="true" /> LinkedIn</a>
+          <a href={PERSONAL_INFO.codeforces} target="_blank" rel="noreferrer"><SiCodeforces aria-hidden="true" /> Codeforces</a>
+        </div>
+      </div>
       <div className="footer-bottom"><span>Lovish Manchanda · New Delhi</span><span>Designed and built with care</span></div>
     </footer>
   </div>

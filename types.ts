@@ -11,6 +11,10 @@ export interface Project {
 export interface Experience {
   role: string;
   company: string;
+  logo?: {
+    src: string;
+    variant?: 'symbol' | 'padded';
+  };
   duration: string;
   location?: string;
   points: string[];
